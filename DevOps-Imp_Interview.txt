@@ -1,0 +1,156 @@
+Deloitte Interview Experience
+✅Position: DevOps Engineer
+
+𝗥𝗼𝘂𝗻𝗱 𝟭: 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗦𝗰𝗿𝗲𝗲𝗻𝗶𝗻𝗴
+
+1. Explain the CI/CD workflow you follow and the kind of pipeline you use. How do you define and invoke pipelines in Jenkins?
+2. What are shared libraries in Jenkins, and how are they written and defined?
+3. What kind of applications do you deploy using Jenkins pipelines, and what deployment tools do you use?
+4. If the Jenkins pipeline runs but the build doesn’t happen, what possible issues could be causing it?
+5. What is the purpose of a webhook, and how is it used in a CI/CD pipeline?
+6. How do you create and manage Kubernetes clusters (using tools like Terraform), and what are the master and worker nodes?
+7. What are common Kubernetes errors you’ve faced (like CrashLoopBackOff, ImagePullError), and how did you resolve them?
+8. What is the command to access a pod and how can you define or create a Kubernetes class or object?
+9. Explain the folder structure of a basic Helm chart. What commands do you use to deploy with Helm?
+10. What are the stages in a Docker image build? Why do we use ENTRYPOINT and CMD instructions?
+11. How do you manage and connect services like DBs, EC2, EKS, or ECS? Include the command to connect to ECS.
+12. Which container registry do you use for storing Docker images?
+
+𝗥𝗼𝘂𝗻𝗱 𝟮: 𝗜𝗻-𝗱𝗲𝗽𝘁𝗵 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗦𝗰𝗿𝗲𝗲𝗻𝗶𝗻g
+
+1. What branching strategy do you follow, and how do you handle merges to avoid breaking the release branch? If a bug appears in production, what’s your approach to resolving it?
+2. Describe your typical deployment flow and CI/CD workflow. What stages do you define in your Jenkins pipeline, and how do you ensure full quality checks during deployment?
+3. How do you use Jenkins shared libraries? Explain their typical structure and how they are integrated into your Jenkinsfiles.
+4. Are you aware of security scanning tools? How do you scan Docker images—both during build and at the registry level? Are you using any extensions or tools for image scanning?
+5. How do you pass environment variables during Docker build commands? What services do you use for storing Docker images?
+6. How do you establish a connection with databases in your deployments or infrastructure setup?
+7. How do you handle authentication for EKS clusters and store secrets securely in your environment?
+8. How do you create AWS Lambda functions and manage the artifacts for deployment? What options do you use to push artifacts to Lambda?
+9. What is email signing and Helm chart signing? Which tools do you use to sign Helm charts?
+
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+You have an application in Account A that needs to access an S3 bucket in Account B. How would you configure this?
+2. Write a Dockerfile for a Node.js application with multi-stage builds.
+3. How do you handle Terraform state file corruption?
+ 4. Your EC2 instance in a private subnet needs to download packages without NAT Gateway. What alternatives exist? 
+5. How do you debug a container that has exited? 
+6. You need to import an existing AWS VPC into Terraform. What are the steps?
+7. How would you implement blue-green eployment in Kubernetes?
+8. How do you manage secrets in Terraform without hardcoding them?
+9.What's the difference between COPY and ADD commands in Dockerfile?
+10 How would you implement cross-account resource provisioning using Terraform?
+11. How would you handle secrets in a Docker container for a PHP application connecting to MySQL?
+12. An S3 bucket was created via Terraform, but someone manually added a policy. How do you handle this drift? 
+14. How do you implement network policies to restrict pod-to-pod communication in Kubernetes?
+15.Write a Python script to backup all files older than 30 days from a directory.
+16. Your company's cloud costs are increasing rapidly. How would you approach cost optimization without impacting performance?
+17 How  would you set up geolocation-based routing using AWS services?
+18. A critical production Kubernetes cluster is experiencing multiple issues. Pods are stuck in ImagePullBackOff, some pods are being evicted, and users are reporting 503 errors from the application. What troubleshooting process will you follow, and how can to avoid this in the future?
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+You’ve got an app running in one AAWS account that needs to access an S3 bucket in another account. How would you set that up securely?
+2. Can you write a Dockerfile for a Node.js app using multi-stage builds — just something you’d actually use in a real project?
+3. Suppose your Terraform state file gets corrupted or out of sync. What steps would you take to recover from that?
+4. You have an EC2 in a private subnet and can’t use a NAT Gateway. How else can it reach the internet for updates or downloads?
+5. A container has crashed or exited suddenly — how would you go about figuring out what went wrong?
+6. There’s an existing AWS VPC created manually, but now you want to manage it through Terraform. How would you import it and make sure nothing breaks?
+7. How would you roll out blue-green deployments in a Kubernetes cluster? What would that look like in practice?
+8. When using Terraform, how do you manage sensitive values like secrets or API keys without hardcoding them?
+9. In a Dockerfile, what’s the practical difference between using COPY and ADD? When would you prefer one over the other?
+10. If you had to create resources across two different AWS accounts using Terraform, how would you set that up?
+11. Imagine you have a PHP app in a Docker container that needs MySQL credentials — how would you pass those securely?
+12. If someone manually changed an S3 bucket policy that was originally created with Terraform, how would you deal with that kind of drift?
+13. How do you enforce rules in Kubernetes to control which pods can talk to each other?
+14. Could you write a small Python script that backs up all files older than 30 days from a folder?
+15. If your team is seeing a spike in cloud costs, how would you go about figuring out why — and cutting cost without hurting performance?
+16. Say you want to serve users in different countries using AWS. How would you route traffic based on user location?
+17. You’re on-call. A production Kubernetes cluster is a mess — pods aren’t pulling images, some are getting evicted, and users are seeing errors. How do you troubleshoot this, and how would you prevent it next time?
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ I recently attended a DevOps interview – here are the questions they asked me:
+💼 1. What is your role in your project?
+ 🌐 2. What is VPC Peering and how does it work?
+ 🧾 3. Write Terraform code to create 5 EC2 instances with different names and sizes.
+ 👥 4. How to check the last 5 users who logged into a Linux system?
+ 🐳 5. What is a multi-stage Dockerfile? Can we use the second stage as the first?
+ 🌍 6. How does an application communicate with the outside world?
+ 🔁 7. A pod is in CrashLoopBackOff. How do you troubleshoot it?
+ 🔧 8. What are the types of services in Kubernetes?
+ 🧠 9. What is a headless service in Kubernetes?
+ ⚙️ 10. Write a Dockerfile for a ReactJS application.
+ 📉 11. In a Kubernetes cluster, one ReplicaSet is not working. How do you debug it?
+ 🖥️ 12. How to check CPU usage of a system?
+ ☁️ 13. What AWS services are used in your project?
+ 🚀 14. What are the CI/CD steps while developing?
+ 🔄 15. Write a CI/CD pipeline to build and push a Node.js app image to Docker Hub.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+𝐑𝐨𝐮𝐧𝐝 𝟏 & 𝟐 – 𝐓𝐞𝐜𝐡𝐧𝐢𝐜𝐚𝐥 𝐃𝐞𝐞𝐩 𝐃𝐢𝐯𝐞 
+1. Tell me about yourself.
+2. ⁠How your day to day activities as a DevOps Engineer.
+3. ⁠What are NAT gateway?
+4. ⁠What are pre-requisites to upgrade K8s cluster?
+5. ⁠What in Pod Disruption Budget (PDB) in K8s?
+6. ⁠Write a shell script on factorial of a number.
+7. ⁠Tell me about the VPC structure setup in your project.
+8. ⁠How is the CI/CD pipeline is setup in your project? What are the security tools integrated?
+9. ⁠How do you manage them? 
+10. ⁠Write a rough pipeline script for microservices architecture. 
+11. ⁠What is multi stage docker build?
+12. ⁠What are manifest files?
+13. ⁠What is Ansible Vault?
+14. ⁠How do we make a K8s cluster highly available? 
+15. ⁠What monitoring tools are setup ? Have you set the alerts and tell me some common errors you faced related to pod management..
+16. ⁠Write a terraform script for VPC architecture for production.
+17. ⁠How many objects can a S3 bucket can store?
+18. ⁠What are IAM roles and policies?
+19. ⁠⁠What are artifacts? 
+20. ⁠What are SATS and DATS?
+21. ⁠How do you find errors in the pipelines?
+22. ⁠What are Ansible Roles?
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+💬 Here are some of the questions I was asked:
+1️⃣ What is ClusterIP and NodePort in Kubernetes?
+ ➡️ Understand how services expose pods within the cluster (ClusterIP) or outside the cluster (NodePort).
+2️⃣ How do you define and use Artifact ID in Jenkins?
+ ➡️ They wanted to know how I manage build artifacts and uniquely identify them using artifactId in Maven builds.
+3️⃣ How do you configure Maven in Jenkins to build code?
+ ➡️ From setting up Maven in Jenkins global tools to writing pom.xml and pipeline steps — full DevOps automation.
+4️⃣ How do you reduce Docker image size? 🐳
+ ➡️ Multi-stage builds, Alpine base images, .dockerignore — clean and lean image strategy.
+5️⃣ Can you explain Kubernetes Services in detail?
+ ➡️ Types of services (ClusterIP, NodePort, LoadBalancer, Headless), how traffic routing works, and when to use what.
+---------------------------------------------------------------------------------------------------------------------------------
+. Tell me about yourself.
+2. ⁠How your day to day activities as a DevOps Engineer.
+3. ⁠What are NAT gateway?
+4. ⁠What are pre-requisites to upgrade K8s cluster?
+5. ⁠What in PDB in K8s?
+6. ⁠Write a shell script on factorial of a number.
+7. ⁠Tell me about the VPC structure setup in your project.
+8. ⁠How is the CI/CD pipeline is setup in your project? What are the security tools integrated?
+9. ⁠How do you manage them? 
+10. ⁠Write a rough pipeline script for microservices architecture. 
+11. ⁠What is multi stage docker build?
+12. ⁠What are manifest files?
+13. ⁠What is Ansible Vault?
+14. ⁠How do we make a K8s cluster highly available? 
+15. ⁠What monitoring tools are setup ? Have you set the alerts and tell me some common errors you faced related to pod management..
+16. ⁠Write a terraform script for VPC architecture for production.
+17. ⁠How many objects can a S3 bucket can store?
+18. ⁠What are IAM roles and policies?
+19. ⁠⁠What are artifacts? 
+20. ⁠What are SATS and DATS?
+21. ⁠How do you find errors in the pipelines?
+22. ⁠What are Ansible Roles?
+23. Reason for Job Change?
+----------------------------------------------------------------------------------------------------------------------
+2. What are shared libraries in Jenkins, and how are they written and defined?
+3. What kind of applications do you deploy using Jenkins pipelines, and what deployment tools do you use?
+4. If the Jenkins pipeline runs but the build doesn’t happen, what possible issues could be causing it?
+5. What is the purpose of a webhook, and how is it used in a CI/CD pipeline?
+6. How do you create and manage Kubernetes clusters (using tools like Terraform), and what are the master and worker nodes?
+7. What are common Kubernetes errors you’ve faced (like CrashLoopBackOff, ImagePullError), and how did you resolve them?
+8. What is the command to access a pod and how can you define or create a Kubernetes class or object?
+9. Explain the folder structure of a basic Helm chart. What commands do you use to deploy with Helm?
+10. What are the stages in a Docker image build? Why do we use ENTRYPOINT and CMD instructions?
+11. How do you manage and connect services like DBs, EC2, EKS, or ECS? Include the command to connect to ECS.
+12. Which container registry do you use for storing Docker images?
+------------------------------------------------------------------------------------------------------------------------------------------------
