@@ -1,0 +1,40 @@
+name: CI/CD
+
+on:
+  push:
+    branches:
+      - main
+      - feature/updated
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate DevOps scripts
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate shell scripts
+        run: |
+          set -e
+          find . -name "*.sh" -print0 | while IFS= read -r -d '' script; do
+            echo "Checking $script"
+            bash -n "$script"
+          done
+
+      - name: Upload scripts
+        uses: actions/upload-artifact@v4
+        with:
+          name: devops-scripts
+          path: |
+            *.sh
+            *.md
+            *.txt
+          if-no-files-found: error
